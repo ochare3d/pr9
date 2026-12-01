@@ -18,3 +18,7 @@ main {
     max-width: 600px;
     border-radius: 10px;
 }
+/* Новый стиль для учебного проекта */
+main h2 {
+    color: #333;
+}
